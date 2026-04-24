@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roberto Cornejo — Resume</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #ffffff;
+      color: #111111;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 60px 40px;
+    }
+
+    header {
+      text-align: center;
+      padding-bottom: 24px;
+      border-bottom: 1px solid #111;
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      font-size: 32px;
+      font-weight: normal;
+      letter-spacing: 0.05em;
+      margin-bottom: 8px;
+    }
+
+    .contact {
+      font-size: 13px;
+      color: #444;
+    }
+
+    .contact a {
+      color: #111;
+      text-decoration: none;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .contact a:hover {
+      border-bottom-color: #111;
+    }
+
+    .contact span {
+      margin: 0 8px;
+      color: #999;
+    }
+
+    section {
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      font-size: 14px;
+      font-weight: bold;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      border-bottom: 1px solid #ccc;
+      padding-bottom: 4px;
+      margin-bottom: 14px;
+    }
+
+    h3 {
+      font-size: 16px;
+      font-weight: bold;
+      margin-bottom: 2px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+    }
+
+    .row .right {
+      font-size: 13px;
+      color: #555;
+      font-style: italic;
+    }
+
+    .sub {
+      font-size: 14px;
+      color: #333;
+      margin-bottom: 8px;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 16px;
+    }
+
+    li {
+      position: relative;
+      margin-bottom: 6px;
+    }
+
+    li::before {
+      content: '•';
+      position: absolute;
+      left: -14px;
+      color: #111;
+    }
+
+    .skills-line {
+      margin-bottom: 6px;
+    }
+
+    .skills-line strong {
+      display: inline-block;
+      min-width: 110px;
+    }
+
+    .entry {
+      margin-bottom: 18px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    a {
+      color: #111;
+    }
+
+    @media print {
+      .container { padding: 30px; }
+      body { font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <h1>Roberto Cornejo</h1>
+    <div class="contact">
+      <a href="mailto:rjesuscornejo99@gmail.com">rjesuscornejo99@gmail.com</a>
+      <span>·</span>
+      (325) 716-9818
+      <span>·</span>
+      <a href="https://github.com/devRob99" target="https://github.com/devRob99">github.com/devRob99</a>
+      <span>·</span>
+      <a href="#" target="_blank">LinkedIn</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <div class="row">
+      <h3>Angelo State University</h3>
+      <span class="right">San Angelo, Texas</span>
+    </div>
+    <div class="row">
+      <div class="sub">B.S. Computer Science &middot; Minors in Cybersecurity and Spanish</div>
+      <span class="right">Expected May 2027</span>
+    </div>
+    <div class="sub">Recent 36 Credits GPA: 3.58 (Dean's List &times;2) &middot; Cumulative GPA: 2.9</div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-line"><strong>Languages:</strong> Java, Swift, Python, C++, JavaScript, SQL</div>
+    <div class="skills-line"><strong>Tools:</strong> Visual Studio Code, IntelliJ IDEA, MySQL, Excel, PowerPoint</div>
+    <div class="skills-line"><strong>Soft Skills:</strong> Bilingual in Spanish, Troubleshooting, Adaptability, Attention to Detail, Time Management</div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="entry">
+      <div class="row">
+        <h3>Balloon Pop Toddlers Game <span style="font-weight: normal; font-style: italic;">&mdash; iOS, App Store</span></h3>
+        <span class="right"><a href="#" target="_blank">View on App Store</a></span>
+      </div>
+      <ul>
+        <li>Published a SwiftUI-based mobile game on the Apple App Store, managing the full release lifecycle including TestFlight beta testing, App Store review, and a v1.1 update.</li>
+        <li>Integrated a Supabase-backed global leaderboard with row-level security and user nickname system.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <h3>Sort Algorithms <span style="font-weight: normal; font-style: italic;">&mdash; Java</span></h3>
+        <span class="right"><a href="https://github.com/devRob99" target="_blank">GitHub</a></span>
+      </div>
+      <ul>
+        <li>Implemented six sorting algorithms including quick, merge, radix, and shell sort.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Work Experience</h2>
+
+    <div class="entry">
+      <div class="row">
+        <h3>Claims Technician</h3>
+        <span class="right">November 2023 &mdash; Present</span>
+      </div>
+      <div class="sub">Health Care Service Corporation (HCSC)</div>
+      <ul>
+        <li>Accurately processed high volumes of insurance claims, resolving data entry errors and maintaining compliance with company standards.</li>
+        <li>Successfully met quota benchmarks while balancing speed and precision with quality.</li>
+        <li>Adapt quickly to frequent software updates, system changes, and evolving workflows.</li>
+        <li>Trusted to manage all responsibilities independently in a hybrid work setting, demonstrating reliability, confidentiality, and self-discipline.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <h3>Processing Service Representative</h3>
+        <span class="right">March 2022 &mdash; April 2023</span>
+      </div>
+      <div class="sub">Performant Recovery, Inc.</div>
+      <ul>
+        <li>Handled sensitive student loan data in a high-volume processing environment.</li>
+        <li>Converted scanned paper documents into accurate digital records for internal database systems.</li>
+        <li>Performed data entry with speed, precision, and strict adherence to confidentiality standards.</li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
