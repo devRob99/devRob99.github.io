@@ -132,7 +132,24 @@
       color: #111;
     }
 
+    .download {
+      margin-top: 12px;
+      font-size: 13px;
+    }
+
+    .download a {
+      text-decoration: none;
+      border: 1px solid #111;
+      padding: 4px 12px;
+    }
+
+    .download a:hover {
+      background: #111;
+      color: #fff;
+    }
+
     @media print {
+      .download { display: none; }
       .container { padding: 30px; }
       body { font-size: 13px; }
     }
@@ -148,9 +165,12 @@
       <span>·</span>
       (325) 716-9818
       <span>·</span>
-      <a href="https://github.com/devRob99" target="https://github.com/devRob99">github.com/devRob99</a>
+      <a href="https://github.com/devRob99" target="_blank">github.com/devRob99</a>
       <span>·</span>
-      <a href="#" target="_blank">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/roberto-cornejo99/" target="_blank">LinkedIn</a>
+    </div>
+    <div class="download">
+      <a href="resume.pdf" download>Download PDF</a>
     </div>
   </header>
 
@@ -161,26 +181,27 @@
       <span class="right">San Angelo, Texas</span>
     </div>
     <div class="row">
-      <div class="sub">B.S. Computer Science &middot; Minors in Cybersecurity and Spanish</div>
-      <span class="right">Expected May 2027</span>
+      <div class="sub">B.S. Computer Science &middot; GPA: 3.0</div>
+      <span class="right">Expected December 2026</span>
     </div>
-    <div class="sub">Recent 36 Credits GPA: 3.58 (Dean's List &times;2) &middot; Cumulative GPA: 2.9</div>
+    <div class="sub">Minors in Cybersecurity and Spanish</div>
   </section>
 
   <section>
     <h2>Skills</h2>
-    <div class="skills-line"><strong>Languages:</strong> Java, Swift, Python, C++, JavaScript, SQL</div>
-    <div class="skills-line"><strong>Tools:</strong> Visual Studio Code, IntelliJ IDEA, MySQL, Excel, PowerPoint</div>
-    <div class="skills-line"><strong>Soft Skills:</strong> Bilingual in Spanish, Troubleshooting, Adaptability, Attention to Detail, Time Management</div>
+    <div class="skills-line"><strong>Languages:</strong> Java, Swift, Python, C++, JavaScript, TypeScript, HTML, CSS, SQL, COBOL, NASM x86 Assembly</div>
+    <div class="skills-line"><strong>Frameworks:</strong> Next.js, SwiftUI, Android SDK</div>
+    <div class="skills-line"><strong>Backend:</strong> Node.js, npm, MySQL, MongoDB, Supabase</div>
+    <div class="skills-line"><strong>Tools &amp; Platforms:</strong> Git, GitHub, CLI, Linux, Ubuntu Server, SSH key-based authentication, VirtualBox, Vercel, VS Code, WebStorm, Xcode, Android Studio</div>
   </section>
 
   <section>
-    <h2>Projects</h2>
+    <h2>Projects &amp; Experience</h2>
 
     <div class="entry">
       <div class="row">
         <h3>Balloon Pop Toddlers Game <span style="font-weight: normal; font-style: italic;">&mdash; iOS, App Store</span></h3>
-        <span class="right"><a href="#" target="_blank">View on App Store</a></span>
+        <span class="right"><a href="https://apps.apple.com/us/app/balloon-pop-toddlers-game/id6760737886" target="_blank">View on App Store</a></span>
       </div>
       <ul>
         <li>Published a SwiftUI-based mobile game on the Apple App Store, managing the full release lifecycle including TestFlight beta testing, App Store review, and a v1.1 update.</li>
@@ -190,11 +211,28 @@
 
     <div class="entry">
       <div class="row">
-        <h3>Sort Algorithms <span style="font-weight: normal; font-style: italic;">&mdash; Java</span></h3>
-        <span class="right"><a href="https://github.com/devRob99" target="_blank">GitHub</a></span>
+        <h3>Memorable Moments 360 <span style="font-weight: normal; font-style: italic;">&mdash; Next.js, TypeScript, Vercel</span></h3>
+        <span class="right"><a href="https://memorablemoments360.vercel.app" target="_blank">View website</a></span>
       </div>
       <ul>
-        <li>Implemented six sorting algorithms including quick, merge, radix, and shell sort.</li>
+        <li>Developed and deployed a client-facing booking website for a small family business specializing in 360 photo booth events.</li>
+        <li>Integrated Resend email API to route contact form submissions (name, email, and requested time slots) directly to the business inbox.</li>
+        <li>Built with Next.js, TypeScript, and Tailwind CSS on Vercel, using Supabase for data persistence and storage.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="row">
+        <h3>Web Developer (Volunteer)</h3>
+        <span class="right">July 2026 &mdash; September 2026</span>
+      </div>
+      <div class="row">
+        <div class="sub">Alliance for Latino Advocacy &amp; Success (ALAS) &middot; Statesville, NC</div>
+        <span class="right"><a href="https://www.alasleaders.com" target="_blank">View website</a></span>
+      </div>
+      <ul>
+        <li>Designed and developed a landing page in Wix Studio with a color palette drawn from the organization&rsquo;s logo, plus a CMS-driven member directory.</li>
+        <li>Built an events page with RSVP registration and day countdown timers, and integrated Wix Donations for online giving.</li>
       </ul>
     </div>
   </section>
@@ -210,9 +248,7 @@
       <div class="sub">Health Care Service Corporation (HCSC)</div>
       <ul>
         <li>Accurately processed high volumes of insurance claims, resolving data entry errors and maintaining compliance with company standards.</li>
-        <li>Successfully met quota benchmarks while balancing speed and precision with quality.</li>
-        <li>Adapt quickly to frequent software updates, system changes, and evolving workflows.</li>
-        <li>Trusted to manage all responsibilities independently in a hybrid work setting, demonstrating reliability, confidentiality, and self-discipline.</li>
+        <li>Gained working exposure to IBM mainframe-based claims processing systems and JCL in a live production healthcare environment.</li>
       </ul>
     </div>
 
@@ -223,9 +259,7 @@
       </div>
       <div class="sub">Performant Recovery, Inc.</div>
       <ul>
-        <li>Handled sensitive student loan data in a high-volume processing environment.</li>
-        <li>Converted scanned paper documents into accurate digital records for internal database systems.</li>
-        <li>Performed data entry with speed, precision, and strict adherence to confidentiality standards.</li>
+        <li>Processed high-volume student loan documents and data entry with strict confidentiality standards in a federal program environment.</li>
       </ul>
     </div>
   </section>
